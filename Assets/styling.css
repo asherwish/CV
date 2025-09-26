@@ -22,3 +22,25 @@ header{
     gap: 20px;
     width: 100vw;
 }
+
+.container div{
+    flex-basis: 200px;
+    border: thick solid whitesmoke;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.container div a{
+    color: black;
+    display: block;
+    text-decoration: none;
+}
+
+.container div a .caption{
+    display: block;
+    padding: 8px;
+}
+
+.container div img{
+    max-width: 200px;
+}
