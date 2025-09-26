@@ -2,3 +2,12 @@
     margin: 0;
     padding: 0;
 }
+
+header{
+    background-color: #1e4beb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
